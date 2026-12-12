@@ -23,4 +23,3 @@ def get_weather(city):
 if __name__ == "__main__":
     city = str(input("Enter a city name : "))
     get_weather(city)
-
