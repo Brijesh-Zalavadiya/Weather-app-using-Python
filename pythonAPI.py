@@ -1,7 +1,8 @@
 import requests
+import api
 
 def get_weather(city):
-    API_KEY = "f0ede4245c54f9721484a8cd1dfecc05"
+    API_KEY = api.API_KEY;
     url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={API_KEY}&units=metric"
 
     try:
